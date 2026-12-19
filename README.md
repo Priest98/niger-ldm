@@ -116,4 +116,4 @@ limit 10;
 - Sentinel-2 L2A: Copernicus / ESA, via Microsoft Planetary Computer
 - LGA boundaries: [geoBoundaries](https://www.geoboundaries.org) (CC BY 4.0)
 
-Author: Abdulrasaq Adam Olayinka, MSc Soil Science, University of Ilorin.
+Author: Abdulrasaq Adam Olayinka, M.Sc. Soil Science (Soil Survey), University of Ilorin (thesis submitted, award pending).
