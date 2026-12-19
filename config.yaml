@@ -1,0 +1,20 @@
+# Study area: any Niger State LGA name as spelled in geoBoundaries
+# (e.g. Bosso, Chanchaga, Paikoro, Shiroro, Lapai, Bida).
+aoi:
+  lga: Bosso
+
+# Start with one dry season to test the pipeline end to end, then widen to
+# 2019-11-01 .. 2026-03-31 so the trend view has enough seasons.
+period:
+  start: "2025-11-01"
+  end: "2026-03-31"
+
+sentinel:
+  max_cloud_cover: 40      # scene-level filter; pixels are cloud-masked anyway
+  crs: "EPSG:32632"        # UTM zone 32N, covers Niger State
+  resolution_m: 20         # native resolution of B11 and SCL
+
+analysis:
+  grid_size_m: 1000        # 1 km analysis cells
+
+data_dir: data

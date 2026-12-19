@@ -1,0 +1,39 @@
+[project]
+name = "niger-ldm"
+version = "0.1.0"
+description = "Niger State Land Degradation Monitor: Sentinel-2 -> PostGIS -> web map"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "pandas",
+  "xarray",
+  "dask[array]",
+  "rasterio",
+  "rioxarray",
+  "shapely>=2",
+  "pyproj",
+  "geopandas",
+  "requests",
+  "pyyaml",
+  "pystac-client",
+  "planetary-computer",
+  "odc-stac",
+  "psycopg[binary]>=3.1",
+  "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 110
